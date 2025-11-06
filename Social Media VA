@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grace Vinluan | Social Media VA Portfolio</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      background-color: #0ea5e9;
+      color: white;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      color: #0f172a;
+      border-bottom: 2px solid #0ea5e9;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    .tools span {
+      display: inline-block;
+      background-color: #e0f2fe;
+      color: #0369a1;
+      padding: 0.5rem 1rem;
+      margin: 0.25rem;
+      border-radius: 9999px;
+      font-size: 0.9rem;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .project {
+      background: white;
+      border-radius: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+    }
+    .project img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .project-content {
+      padding: 1rem;
+    }
+    .contact a {
+      color: #0ea5e9;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Grace Vinluan</h1>
+    <p>Social Media Virtual Assistant | Multimedia Creator</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>Hi, I’m <strong>Grace Vinluan</strong>, a <strong>Social Media Virtual Assistant</strong> with a strong foundation in customer service and a growing passion for digital content creation. My background has equipped me with the communication skills and attention to detail needed to understand audience needs and deliver engaging, on-brand content.</p>
+    <p>I specialize in crafting visually appealing designs and videos that connect with viewers and strengthen a brand’s presence online. Using tools like <strong>CapCut</strong>, <strong>Canva</strong>, <strong>Descript</strong>, <strong>ClickUp</strong>, <strong>Notion</strong>, <strong>GoHighLevel</strong>, <strong>ActiveCampaign</strong>, and <strong>ClickFunnels</strong>, I help bring creative ideas to life — whether it’s editing dynamic short-form videos, designing lead magnets, or building marketing assets that drive engagement.</p>
+  </section>
+
+  <section class="tools">
+    <h2>Tools I Use</h2>
+    <div>
+      <span>CapCut</span><span>Canva</span><span>Descript</span><span>ClickUp</span><span>Notion</span><span>GoHighLevel</span><span>ActiveCampaign</span><span>ClickFunnels</span>
+    </div>
+  </section>
+
+  <section class="projects">
+    <h2>Featured Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200?text=TikTok+Gameplay+Video" alt="TikTok Gameplay Video">
+        <div class="project-content">
+          <h3>Valorant TikTok Gameplay Video</h3>
+          <p>A short-form gaming video edited for TikTok, showcasing dynamic pacing and engagement techniques.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200?text=Lead+Magnet+Design" alt="Lead Magnet Design">
+        <div class="project-content">
+          <h3>Lead Magnet Design</h3>
+          <p>Visually appealing lead magnet layout designed to attract and convert potential customers.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200?text=Lead+Magnet+Teaser" alt="Lead Magnet Teaser">
+        <div class="project-content">
+          <h3>Lead Magnet Teaser Video</h3>
+          <p>Teaser video promoting a business lead magnet, combining motion design and concise messaging.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:gracevinluan0121@gmail.com">gracevinluan0121@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/grace-s-vinluan" target="_blank">linkedin.com/in/grace-s-vinluan</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Grace Vinluan | Social Media VA Portfolio</p>
+  </footer>
+</body>
+</html>
